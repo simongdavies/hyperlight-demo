@@ -1,0 +1,5 @@
+# Rust build output
+**/target/
+
+# Cargo lock files for binary crates (optional — uncomment if you want to track them)
+# Cargo.lock
